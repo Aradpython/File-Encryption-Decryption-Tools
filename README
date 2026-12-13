@@ -1,0 +1,15 @@
+# File Encryption & Decryption Tool
+
+A Python desktop app (Tkinter) that encrypts and decrypts any file using the Fernet algorithm from the `cryptography` library.
+
+## Features
+- Generate and save a random `.key` file
+- Encrypt any file → `.encrypted`
+- Decrypt with the correct key → restored file
+- Clear error handling (wrong key, missing file, invalid key, etc.)
+
+## Setup
+```bash
+pip install -r requirements.txt
+python gui.py
+```

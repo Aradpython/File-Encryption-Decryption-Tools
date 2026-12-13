@@ -1,0 +1,6 @@
+pycache/
+*.pyc
+*.key
+*.encrypted
+.venv/
+venv/
